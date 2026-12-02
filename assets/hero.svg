@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="230" viewBox="0 0 360 230" role="img" aria-label="Animated code editor window typing a Java backend">
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 15px; }
+    .kw { fill: #ff7b72; } .fn { fill: #d2a8ff; } .st { fill: #a5d6ff; } .tx { fill: #e6edf3; } .cm { fill: #8b949e; }
+    .l { opacity: 0; animation: show 9s infinite; }
+    .l1 { animation-delay: 0.3s; } .l2 { animation-delay: 1.3s; } .l3 { animation-delay: 2.3s; }
+    .l4 { animation-delay: 3.3s; } .l5 { animation-delay: 4.3s; }
+    @keyframes show {
+      0% { opacity: 0; transform: translateX(-6px); }
+      6%, 88% { opacity: 1; transform: translateX(0); }
+      96%, 100% { opacity: 0; transform: translateX(0); }
+    }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .ok { opacity: 0; animation: ok 9s infinite; }
+    @keyframes ok { 0%,55% { opacity: 0; } 62%, 88% { opacity: 1; } 96%,100% { opacity: 0; } }
+  </style>
+  <g class="float">
+    <rect x="8" y="8" width="344" height="200" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <path d="M8 20a12 12 0 0 1 12-12h320a12 12 0 0 1 12 12v22H8z" fill="#161b22"/>
+    <circle cx="28" cy="28" r="6" fill="#ff5f56"/><circle cx="48" cy="28" r="6" fill="#ffbd2e"/><circle cx="68" cy="28" r="6" fill="#27c93f"/>
+    <text x="180" y="33" class="mono cm" font-size="12" style="font-size:12px">Backend.java</text>
+
+    <g class="mono">
+      <text x="28" y="74" class="l l1"><tspan class="kw">public class</tspan> <tspan class="fn">Backend</tspan> <tspan class="tx">{</tspan></text>
+      <text x="48" y="98" class="l l2"><tspan class="kw">var</tspan> <tspan class="tx">api = </tspan><tspan class="kw">new</tspan> <tspan class="fn">Api</tspan><tspan class="tx">();</tspan></text>
+      <text x="48" y="122" class="l l3"><tspan class="tx">api.</tspan><tspan class="fn">connect</tspan><tspan class="tx">(</tspan><tspan class="st">"postgres"</tspan><tspan class="tx">);</tspan></text>
+      <text x="48" y="146" class="l l4"><tspan class="tx">api.</tspan><tspan class="fn">start</tspan><tspan class="tx">(</tspan><tspan class="st">8080</tspan><tspan class="tx">);</tspan></text>
+      <text x="28" y="170" class="l l5 tx">}</text>
+      <rect class="cursor" x="42" y="180" width="9" height="3" fill="#58a6ff"/>
+      <text x="28" y="198" class="ok" fill="#3fb950" style="font-size:12px">● Started on :8080</text>
+    </g>
+  </g>
+</svg>
