@@ -1,12 +1,6 @@
-<img align="right" width="320" src="https://raw.githubusercontent.com/PakiQuian/PakiQuian/main/assets/hero.svg" alt="Animated code editor typing a Java backend" />
-
-# Francisco Quian Blanco
-
-**Software Engineer · Backend & Full Stack · Buenos Aires, Argentina**
+<img src="https://raw.githubusercontent.com/PakiQuian/PakiQuian/main/assets/banner.svg" alt="Francisco Quian Blanco, Software Engineer, Backend and Full Stack, Buenos Aires, Argentina" width="100%" />
 
 I care about software architecture and full stack systems that hold up in production. I'm a co-founder of Elevatio, where we build Red-e4u, a POS, online ordering and kitchen display platform for independent businesses.
-
-<br clear="right" />
 
 ## Featured projects
 
